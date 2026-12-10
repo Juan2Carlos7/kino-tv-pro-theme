@@ -1,1 +1,809 @@
-{"id":"kino-tv-pro-cuervo-carmesi","name":"Kino TV Pro · Cuervo Carmesí","version":"1.0.0","apiVersion":26,"entry":"plugin.js","description":"Tema ninja nocturno: luna roja, cuervos y degradado carmesí, con logo Kino TV Pro. Para celular y TV.","hosts":[],"categories":["themes"],"icon":"icon.png","author":"Juan Carlos Velasquez","appThemes":[{"id":"cuervo-carmesi","name":{"es":"Kino TV Pro · Cuervo Carmesí","en":"Kino TV Pro · Crimson Crow"},"experience":"full","pluginColors":"override","colors":{"accent":"#E0102A","onAccent":"#FFFFFF","background":"#07030A","surface":"#140810","surfaceHigh":"#22101A","railPanel":"#0D0509","textPrimary":"#F5ECEE","textSecondary":"#BFA9AE","focus":"#FF3B4E","onFocus":"#000000","outline":"#4A1C26","border":"#8A1424","favorite":"#FF3B4E","placeholderTop":"#1E0A12","placeholderBottom":"#0A0306","scrim":"#000000"},"background":{"type":"gradient","colors":["#07030A","#2A0610","#5A0A18"],"angle":160,"image":{"asset":"background","fit":"cover","dim":0.45}},"shape":{"cardRadius":14,"channelRadius":14,"buttonRadius":24,"chipRadius":20,"dialogRadius":22,"inputRadius":12,"heroRadius":20,"railItemRadius":14,"dialogBorder":1,"menuBorder":1,"headerBorder":1,"cardBorder":0,"panelBorder":1},"typography":{"scale":1.0,"titleScale":1.08,"bodyScale":1.0},"elevation":{"cardShadow":0.6,"dialogShadow":0.8,"heroScrim":0.7},"motion":{"focusZoom":1.08,"crossfadeMs":420,"heroDrift":"on"},"player":{"buttonScale":1.1,"playButtonScale":1.3,"seekBarScale":1.3,"labelScale":1.0,"buttonShape":"circle"},"style":{"gloss":0.6},"layout":{"hero":"framed","rail":"floating"},"surfaces":{"button":{"fill":{"type":"gradient","colors":["#E0102A","#8E0012"],"angle":180},"stroke":{"width":1,"color":"#FF8A95"},"glow":{"color":"#E0102A","radius":12,"alpha":0.5}},"buttonGhost":{"fill":{"type":"solid","color":"#22101A"},"stroke":{"width":1,"color":"#6A2230"}},"navActive":{"fill":{"type":"solid","color":"#2A0A12"},"stroke":{"width":1.5,"color":"#E0102A"},"glow":{"color":"#E0102A","radius":10,"alpha":0.55}},"rail":{"fill":{"type":"gradient","colors":["#140810","#07030A"],"angle":180},"stroke":{"width":1,"color":"#4A1C26"}},"iconButton":{"fill":{"type":"solid","color":"#22101A"},"stroke":{"width":1,"color":"#6A2230"}},"card":{"glow":{"color":"#E0102A","radius":8,"alpha":0.2}},"cardFocus":{"stroke":{"width":2,"color":"#F5ECEE"},"glow":{"color":"#E0102A","radius":16,"alpha":0.6}},"focus":{"stroke":{"width":2,"color":"#FF3B4E"},"glow":{"color":"#E0102A","radius":10,"alpha":0.5}},"hero":{"stroke":{"width":1,"color":"#8A1424"},"glow":{"color":"#E0102A","radius":18,"alpha":0.35}},"progress":{"fill":{"type":"gradient","colors":["#FF3B4E","#E0102A"],"angle":90}}},"logo":{"wordmark":{"size":[393,48],"paths":[{"d":"M24 4 A20 20 0 1 0 24 44 A20 20 0 1 0 24 4 Z","fill":"accent"},{"d":"M10 24 L20 20 L24 14 L27 20 L38 18 L30 24 L34 30 L25 27 L18 32 L20 26 Z","fill":"#0A0306"},{"d":"M89 40H84L71 23L67 26V40H63V4H67V22Q69 20 70 18Q72 17 74 15L83 4H88L74 20ZM98 13V40H93V13ZM96 3Q96 3 97 4Q98 4 98 6Q98 7 97 8Q96 9 96 9Q94 9 94 8Q93 7 93 6Q93 4 94 4Q94 3 96 3ZM119 13Q124 13 126 15Q129 17 129 23V40H124V23Q124 20 123 18Q121 16 118 16Q114 16 112 19Q110 21 110 26V40H106V13H110L110 17H110Q111 15 113 14Q114 14 116 13Q117 13 119 13ZM160 26Q160 30 159 32Q159 35 157 37Q155 39 153 40Q151 40 148 40Q145 40 143 40Q141 39 139 37Q137 35 136 32Q136 30 136 26Q136 22 137 19Q138 16 141 14Q144 13 148 13Q152 13 154 14Q157 16 159 19Q160 22 160 26ZM140 26Q140 30 141 32Q142 34 143 36Q145 37 148 37Q151 37 152 36Q154 34 155 32Q156 30 156 26Q156 23 155 21Q154 19 152 18Q151 16 148 16Q144 16 142 19Q140 22 140 26ZM192 40H188V8H176V4H203V8H192ZM234 4 221 40H217L204 4H208L217 27Q217 29 218 30Q218 31 218 33Q219 34 219 35Q219 34 219 32Q220 31 220 30Q221 29 221 27L229 4Z","fill":"textPrimary"},{"d":"M286 4 H383 Q389 4 389 10 V40 Q389 46 383 46 H286 Q280 46 280 40 V10 Q280 4 286 4 Z","fill":"accent"},{"d":"M308 4Q315 4 318 7Q322 10 322 15Q322 17 321 19Q320 21 319 23Q317 24 314 25Q311 26 307 26H303V40H299V4ZM308 8H303V22H307Q310 22 313 22Q315 21 316 19Q317 18 317 15Q317 12 315 10Q313 8 308 8ZM341 13Q342 13 343 13Q344 13 344 13L344 17Q343 17 342 17Q341 17 341 17Q339 17 338 17Q336 18 335 19Q334 20 334 22Q333 24 333 26V40H328V13H332L333 18H333Q334 17 335 15Q336 14 338 13Q339 13 341 13ZM372 26Q372 30 372 32Q371 35 369 37Q367 39 365 40Q363 40 360 40Q357 40 355 40Q353 39 351 37Q350 35 349 32Q348 30 348 26Q348 22 349 19Q351 16 353 14Q356 13 360 13Q364 13 366 14Q369 16 371 19Q372 22 372 26ZM352 26Q352 30 353 32Q354 34 356 36Q357 37 360 37Q363 37 364 36Q366 34 367 32Q368 30 368 26Q368 23 367 21Q366 19 364 18Q363 16 360 16Q356 16 354 19Q352 22 352 26Z","fill":"onAccent"}]},"mark":{"size":[48,48],"paths":[{"d":"M24 4 A20 20 0 1 0 24 44 A20 20 0 1 0 24 4 Z","fill":"accent"},{"d":"M10 24 L20 20 L24 14 L27 20 L38 18 L30 24 L34 30 L25 27 L18 32 L20 26 Z","fill":"#0A0306"}]}},"assets":[{"id":"background","path":"assets/background.png","sha256":"682fe84e266d06f25975ad7be81034f1402c1d78d6e2ebd5e8b425f04c599857","bytes":1980727},{"id":"background-phone","path":"assets/background-phone.png","sha256":"7cfff94b08ebc4ec5277fc7d8003dcec5a935614e50d61eb377a67f263894691","bytes":1883358}],"phone":{"background":{"type":"gradient","colors":["#07030A","#2A0610","#5A0A18"],"angle":180,"image":{"asset":"background-phone","fit":"top","dim":0.45}},"typography":{"scale":1.0},"player":{"buttonScale":1.0,"playButtonScale":1.2}},"tv":{"typography":{"scale":1.05,"titleScale":1.1},"motion":{"focusZoom":1.1}},"adjustable":{"colors.accent":{"swatches":["#E0102A","#B0001C","#FF3B4E","#9B1B5A","#7C4DFF","#FFB300","#00B8D4","#E6E6E6"]},"colors.focus":{"swatches":["#FF3B4E","#FFFFFF","#FFB300","#00B8D4"]},"colors.surface":{"swatches":["#140810","#0E0E12","#1A0A0A","#101018"]},"colors.border":{"swatches":["#8A1424","#4A1C26","#FFFFFF","#FFB300"]},"colors.textPrimary":true,"background":true,"shape.cardRadius":{"min":0,"max":28},"shape.buttonRadius":{"min":0,"max":32},"shape.dialogRadius":{"min":0,"max":32},"shape.heroRadius":{"min":0,"max":32},"shape.railItemRadius":{"min":0,"max":24},"shape.cardBorder":{"min":0,"max":3},"shape.dialogBorder":{"min":0,"max":3},"typography.scale":{"min":0.9,"max":1.3},"typography.titleScale":{"min":0.9,"max":1.3},"typography.bodyScale":{"min":0.9,"max":1.3},"elevation.cardShadow":{"min":0,"max":1},"elevation.heroScrim":{"min":0.3,"max":1},"motion.focusZoom":{"min":1,"max":1.15},"motion.crossfadeMs":{"min":0,"max":800},"motion.heroDrift":true,"player.buttonScale":{"min":0.8,"max":1.4},"player.playButtonScale":{"min":0.8,"max":1.6},"player.seekBarScale":{"min":0.8,"max":2},"player.labelScale":{"min":0.85,"max":1.3},"player.buttonShape":true}},{"id":"luna-sangre","name":{"es":"Kino TV Pro · Luna de Sangre","en":"Kino TV Pro · Blood Moon"},"experience":"full","pluginColors":"override","colors":{"accent":"#FF2D3F","onAccent":"#FFFFFF","background":"#0A0204","surface":"#140810","surfaceHigh":"#22101A","railPanel":"#0D0509","textPrimary":"#F5ECEE","textSecondary":"#BFA9AE","focus":"#FF3B4E","onFocus":"#000000","outline":"#4A1C26","border":"#8A1424","favorite":"#FF3B4E","placeholderTop":"#1E0A12","placeholderBottom":"#0A0306","scrim":"#000000"},"background":{"type":"gradient","colors":["#0A0204","#3A0410","#7A0A1E"],"angle":160,"image":{"asset":"background","fit":"cover","dim":0.35}},"shape":{"cardRadius":14,"channelRadius":14,"buttonRadius":24,"chipRadius":20,"dialogRadius":22,"inputRadius":12,"heroRadius":20,"railItemRadius":14,"dialogBorder":1,"menuBorder":1,"headerBorder":1,"cardBorder":0,"panelBorder":1},"typography":{"scale":1.0,"titleScale":1.08,"bodyScale":1.0},"elevation":{"cardShadow":0.6,"dialogShadow":0.8,"heroScrim":0.7},"motion":{"focusZoom":1.08,"crossfadeMs":420,"heroDrift":"on"},"player":{"buttonScale":1.1,"playButtonScale":1.3,"seekBarScale":1.3,"labelScale":1.0,"buttonShape":"circle"},"style":{"gloss":0.8},"layout":{"hero":"framed","rail":"floating"},"surfaces":{"button":{"fill":{"type":"gradient","colors":["#FF2D3F","#8E0012"],"angle":180},"stroke":{"width":1,"color":"#FF8A95"},"glow":{"color":"#FF2D3F","radius":12,"alpha":0.5}},"navActive":{"fill":{"type":"solid","color":"#2A0A12"},"stroke":{"width":1.5,"color":"#FF2D3F"},"glow":{"color":"#FF2D3F","radius":10,"alpha":0.55}},"card":{"glow":{"color":"#FF2D3F","radius":8,"alpha":0.2}},"cardFocus":{"stroke":{"width":2,"color":"#F5ECEE"},"glow":{"color":"#FF2D3F","radius":16,"alpha":0.6}},"focus":{"stroke":{"width":2,"color":"#FF3B4E"},"glow":{"color":"#FF2D3F","radius":10,"alpha":0.5}},"hero":{"stroke":{"width":1,"color":"#8A1424"},"glow":{"color":"#FF2D3F","radius":18,"alpha":0.35}},"progress":{"fill":{"type":"gradient","colors":["#FF3B4E","#FF2D3F"],"angle":90}}},"logo":{"wordmark":{"size":[393,48],"paths":[{"d":"M24 4 A20 20 0 1 0 24 44 A20 20 0 1 0 24 4 Z","fill":"accent"},{"d":"M10 24 L20 20 L24 14 L27 20 L38 18 L30 24 L34 30 L25 27 L18 32 L20 26 Z","fill":"#0A0306"},{"d":"M89 40H84L71 23L67 26V40H63V4H67V22Q69 20 70 18Q72 17 74 15L83 4H88L74 20ZM98 13V40H93V13ZM96 3Q96 3 97 4Q98 4 98 6Q98 7 97 8Q96 9 96 9Q94 9 94 8Q93 7 93 6Q93 4 94 4Q94 3 96 3ZM119 13Q124 13 126 15Q129 17 129 23V40H124V23Q124 20 123 18Q121 16 118 16Q114 16 112 19Q110 21 110 26V40H106V13H110L110 17H110Q111 15 113 14Q114 14 116 13Q117 13 119 13ZM160 26Q160 30 159 32Q159 35 157 37Q155 39 153 40Q151 40 148 40Q145 40 143 40Q141 39 139 37Q137 35 136 32Q136 30 136 26Q136 22 137 19Q138 16 141 14Q144 13 148 13Q152 13 154 14Q157 16 159 19Q160 22 160 26ZM140 26Q140 30 141 32Q142 34 143 36Q145 37 148 37Q151 37 152 36Q154 34 155 32Q156 30 156 26Q156 23 155 21Q154 19 152 18Q151 16 148 16Q144 16 142 19Q140 22 140 26ZM192 40H188V8H176V4H203V8H192ZM234 4 221 40H217L204 4H208L217 27Q217 29 218 30Q218 31 218 33Q219 34 219 35Q219 34 219 32Q220 31 220 30Q221 29 221 27L229 4Z","fill":"textPrimary"},{"d":"M286 4 H383 Q389 4 389 10 V40 Q389 46 383 46 H286 Q280 46 280 40 V10 Q280 4 286 4 Z","fill":"accent"},{"d":"M308 4Q315 4 318 7Q322 10 322 15Q322 17 321 19Q320 21 319 23Q317 24 314 25Q311 26 307 26H303V40H299V4ZM308 8H303V22H307Q310 22 313 22Q315 21 316 19Q317 18 317 15Q317 12 315 10Q313 8 308 8ZM341 13Q342 13 343 13Q344 13 344 13L344 17Q343 17 342 17Q341 17 341 17Q339 17 338 17Q336 18 335 19Q334 20 334 22Q333 24 333 26V40H328V13H332L333 18H333Q334 17 335 15Q336 14 338 13Q339 13 341 13ZM372 26Q372 30 372 32Q371 35 369 37Q367 39 365 40Q363 40 360 40Q357 40 355 40Q353 39 351 37Q350 35 349 32Q348 30 348 26Q348 22 349 19Q351 16 353 14Q356 13 360 13Q364 13 366 14Q369 16 371 19Q372 22 372 26ZM352 26Q352 30 353 32Q354 34 356 36Q357 37 360 37Q363 37 364 36Q366 34 367 32Q368 30 368 26Q368 23 367 21Q366 19 364 18Q363 16 360 16Q356 16 354 19Q352 22 352 26Z","fill":"onAccent"}]},"mark":{"size":[48,48],"paths":[{"d":"M24 4 A20 20 0 1 0 24 44 A20 20 0 1 0 24 4 Z","fill":"accent"},{"d":"M10 24 L20 20 L24 14 L27 20 L38 18 L30 24 L34 30 L25 27 L18 32 L20 26 Z","fill":"#0A0306"}]}},"assets":[{"id":"background","path":"assets/background.png","sha256":"682fe84e266d06f25975ad7be81034f1402c1d78d6e2ebd5e8b425f04c599857","bytes":1980727},{"id":"background-phone","path":"assets/background-phone.png","sha256":"7cfff94b08ebc4ec5277fc7d8003dcec5a935614e50d61eb377a67f263894691","bytes":1883358}],"phone":{"background":{"type":"gradient","colors":["#0A0204","#3A0410","#7A0A1E"],"angle":180,"image":{"asset":"background-phone","fit":"top","dim":0.35}},"typography":{"scale":1.0},"player":{"buttonScale":1.0,"playButtonScale":1.2}},"tv":{"typography":{"scale":1.05,"titleScale":1.1},"motion":{"focusZoom":1.1}},"adjustable":{"colors.accent":{"swatches":["#E0102A","#B0001C","#FF3B4E","#9B1B5A","#7C4DFF","#FFB300","#00B8D4","#E6E6E6"]},"colors.focus":{"swatches":["#FF3B4E","#FFFFFF","#FFB300","#00B8D4"]},"background":true,"shape.cardRadius":{"min":0,"max":28},"shape.buttonRadius":{"min":0,"max":32},"typography.scale":{"min":0.9,"max":1.3},"motion.focusZoom":{"min":1,"max":1.15},"player.buttonScale":{"min":0.8,"max":1.4},"player.playButtonScale":{"min":0.8,"max":1.6},"player.buttonShape":true}},{"id":"cuervo-lite","name":{"es":"Kino TV Pro · Ligero","en":"Kino TV Pro · Lite"},"experience":"light","colors":{"accent":"#E0102A","onAccent":"#FFFFFF","background":"#07030A","surface":"#140810","surfaceHigh":"#22101A","railPanel":"#0D0509","textPrimary":"#F5ECEE","textSecondary":"#BFA9AE","focus":"#FF3B4E","onFocus":"#000000","outline":"#4A1C26","border":"#8A1424","favorite":"#FF3B4E","placeholderTop":"#1E0A12","placeholderBottom":"#0A0306","scrim":"#000000"},"background":{"type":"gradient","colors":["#07030A","#2A0610","#5A0A18"],"angle":160},"logo":{"mark":{"size":[48,48],"paths":[{"d":"M24 4 A20 20 0 1 0 24 44 A20 20 0 1 0 24 4 Z","fill":"accent"},{"d":"M10 24 L20 20 L24 14 L27 20 L38 18 L30 24 L34 30 L25 27 L18 32 L20 26 Z","fill":"#0A0306"}]}},"adjustable":{"colors.accent":{"swatches":["#E0102A","#B0001C","#FF3B4E","#9B1B5A","#7C4DFF","#FFB300","#00B8D4","#E6E6E6"]},"typography.scale":{"min":0.9,"max":1.3}}}]}
+{
+  "id": "kino-tv-pro-cuervo-carmesi",
+  "name": "Kino TV Pro · Cuervo Carmesí",
+  "version": "1.0.0",
+  "apiVersion": 26,
+  "entry": "plugin.js",
+  "description": "Tema ninja nocturno: luna roja, cuervos y degradado carmesí, con logo Kino TV Pro. Para celular y TV.",
+  "hosts": [],
+  "categories": [
+    "themes"
+  ],
+  "icon": "icon.png",
+  "author": "Juan Carlos Velasquez",
+  "appThemes": [
+    {
+      "id": "cuervo-carmesi",
+      "name": {
+        "es": "Kino TV Pro · Cuervo Carmesí",
+        "en": "Kino TV Pro · Crimson Crow"
+      },
+      "experience": "full",
+      "pluginColors": "override",
+      "colors": {
+        "accent": "#E0102A",
+        "onAccent": "#FFFFFF",
+        "background": "#07030A",
+        "surface": "#140810",
+        "surfaceHigh": "#22101A",
+        "railPanel": "#0D0509",
+        "textPrimary": "#F5ECEE",
+        "textSecondary": "#BFA9AE",
+        "focus": "#FF3B4E",
+        "onFocus": "#000000",
+        "outline": "#4A1C26",
+        "border": "#8A1424",
+        "favorite": "#FF3B4E",
+        "placeholderTop": "#1E0A12",
+        "placeholderBottom": "#0A0306",
+        "scrim": "#000000"
+      },
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#07030A",
+          "#2A0610",
+          "#5A0A18"
+        ],
+        "angle": 160,
+        "image": {
+          "asset": "background",
+          "fit": "cover",
+          "dim": 0.45
+        }
+      },
+      "shape": {
+        "cardRadius": 14,
+        "channelRadius": 14,
+        "buttonRadius": 24,
+        "chipRadius": 20,
+        "dialogRadius": 22,
+        "inputRadius": 12,
+        "heroRadius": 20,
+        "railItemRadius": 14,
+        "dialogBorder": 1,
+        "menuBorder": 1,
+        "headerBorder": 1,
+        "cardBorder": 0,
+        "panelBorder": 1
+      },
+      "typography": {
+        "scale": 1,
+        "titleScale": 1.08,
+        "bodyScale": 1
+      },
+      "elevation": {
+        "cardShadow": 0.6,
+        "dialogShadow": 0.8,
+        "heroScrim": 0.7
+      },
+      "motion": {
+        "focusZoom": 1.08,
+        "crossfadeMs": 420,
+        "heroDrift": "on"
+      },
+      "player": {
+        "buttonScale": 1.1,
+        "playButtonScale": 1.3,
+        "seekBarScale": 1.3,
+        "labelScale": 1,
+        "buttonShape": "circle"
+      },
+      "style": {
+        "gloss": 0.6
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "surfaces": {
+        "button": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#E0102A",
+              "#8E0012"
+            ],
+            "angle": 180
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#FF8A95"
+          },
+          "glow": {
+            "color": "#E0102A",
+            "radius": 12,
+            "alpha": 0.5
+          }
+        },
+        "buttonGhost": {
+          "fill": {
+            "type": "solid",
+            "color": "#22101A"
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#6A2230"
+          }
+        },
+        "navActive": {
+          "fill": {
+            "type": "solid",
+            "color": "#2A0A12"
+          },
+          "stroke": {
+            "width": 1.5,
+            "color": "#E0102A"
+          },
+          "glow": {
+            "color": "#E0102A",
+            "radius": 10,
+            "alpha": 0.55
+          }
+        },
+        "rail": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#140810",
+              "#07030A"
+            ],
+            "angle": 180
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#4A1C26"
+          }
+        },
+        "iconButton": {
+          "fill": {
+            "type": "solid",
+            "color": "#22101A"
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#6A2230"
+          }
+        },
+        "card": {
+          "glow": {
+            "color": "#E0102A",
+            "radius": 8,
+            "alpha": 0.2
+          }
+        },
+        "cardFocus": {
+          "stroke": {
+            "width": 2,
+            "color": "#F5ECEE"
+          },
+          "glow": {
+            "color": "#E0102A",
+            "radius": 16,
+            "alpha": 0.6
+          }
+        },
+        "focus": {
+          "stroke": {
+            "width": 2,
+            "color": "#FF3B4E"
+          },
+          "glow": {
+            "color": "#E0102A",
+            "radius": 10,
+            "alpha": 0.5
+          }
+        },
+        "hero": {
+          "stroke": {
+            "width": 1,
+            "color": "#8A1424"
+          },
+          "glow": {
+            "color": "#E0102A",
+            "radius": 18,
+            "alpha": 0.35
+          }
+        },
+        "progress": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#FF3B4E",
+              "#E0102A"
+            ],
+            "angle": 90
+          }
+        }
+      },
+      "logo": {
+        "wordmark": {
+          "size": [
+            393,
+            48
+          ],
+          "paths": [
+            {
+              "d": "M24 4 A20 20 0 1 0 24 44 A20 20 0 1 0 24 4 Z",
+              "fill": "accent"
+            },
+            {
+              "d": "M10 24 L20 20 L24 14 L27 20 L38 18 L30 24 L34 30 L25 27 L18 32 L20 26 Z",
+              "fill": "#0A0306"
+            },
+            {
+              "d": "M89 40H84L71 23L67 26V40H63V4H67V22Q69 20 70 18Q72 17 74 15L83 4H88L74 20ZM98 13V40H93V13ZM96 3Q96 3 97 4Q98 4 98 6Q98 7 97 8Q96 9 96 9Q94 9 94 8Q93 7 93 6Q93 4 94 4Q94 3 96 3ZM119 13Q124 13 126 15Q129 17 129 23V40H124V23Q124 20 123 18Q121 16 118 16Q114 16 112 19Q110 21 110 26V40H106V13H110L110 17H110Q111 15 113 14Q114 14 116 13Q117 13 119 13ZM160 26Q160 30 159 32Q159 35 157 37Q155 39 153 40Q151 40 148 40Q145 40 143 40Q141 39 139 37Q137 35 136 32Q136 30 136 26Q136 22 137 19Q138 16 141 14Q144 13 148 13Q152 13 154 14Q157 16 159 19Q160 22 160 26ZM140 26Q140 30 141 32Q142 34 143 36Q145 37 148 37Q151 37 152 36Q154 34 155 32Q156 30 156 26Q156 23 155 21Q154 19 152 18Q151 16 148 16Q144 16 142 19Q140 22 140 26ZM192 40H188V8H176V4H203V8H192ZM234 4 221 40H217L204 4H208L217 27Q217 29 218 30Q218 31 218 33Q219 34 219 35Q219 34 219 32Q220 31 220 30Q221 29 221 27L229 4Z",
+              "fill": "textPrimary"
+            },
+            {
+              "d": "M286 4 H383 Q389 4 389 10 V40 Q389 46 383 46 H286 Q280 46 280 40 V10 Q280 4 286 4 Z",
+              "fill": "accent"
+            },
+            {
+              "d": "M308 4Q315 4 318 7Q322 10 322 15Q322 17 321 19Q320 21 319 23Q317 24 314 25Q311 26 307 26H303V40H299V4ZM308 8H303V22H307Q310 22 313 22Q315 21 316 19Q317 18 317 15Q317 12 315 10Q313 8 308 8ZM341 13Q342 13 343 13Q344 13 344 13L344 17Q343 17 342 17Q341 17 341 17Q339 17 338 17Q336 18 335 19Q334 20 334 22Q333 24 333 26V40H328V13H332L333 18H333Q334 17 335 15Q336 14 338 13Q339 13 341 13ZM372 26Q372 30 372 32Q371 35 369 37Q367 39 365 40Q363 40 360 40Q357 40 355 40Q353 39 351 37Q350 35 349 32Q348 30 348 26Q348 22 349 19Q351 16 353 14Q356 13 360 13Q364 13 366 14Q369 16 371 19Q372 22 372 26ZM352 26Q352 30 353 32Q354 34 356 36Q357 37 360 37Q363 37 364 36Q366 34 367 32Q368 30 368 26Q368 23 367 21Q366 19 364 18Q363 16 360 16Q356 16 354 19Q352 22 352 26Z",
+              "fill": "onAccent"
+            }
+          ]
+        },
+        "mark": {
+          "size": [
+            48,
+            48
+          ],
+          "paths": [
+            {
+              "d": "M24 4 A20 20 0 1 0 24 44 A20 20 0 1 0 24 4 Z",
+              "fill": "accent"
+            },
+            {
+              "d": "M10 24 L20 20 L24 14 L27 20 L38 18 L30 24 L34 30 L25 27 L18 32 L20 26 Z",
+              "fill": "#0A0306"
+            }
+          ]
+        }
+      },
+      "assets": [
+        {
+          "id": "background",
+          "path": "assets/background.png",
+          "sha256": "682fe84e266d06f25975ad7be81034f1402c1d78d6e2ebd5e8b425f04c599857",
+          "bytes": 1980727
+        },
+        {
+          "id": "background-phone",
+          "path": "assets/background-phone.png",
+          "sha256": "7cfff94b08ebc4ec5277fc7d8003dcec5a935614e50d61eb377a67f263894691",
+          "bytes": 1883358
+        }
+      ],
+      "phone": {
+        "background": {
+          "type": "gradient",
+          "colors": [
+            "#07030A",
+            "#2A0610",
+            "#5A0A18"
+          ],
+          "angle": 180,
+          "image": {
+            "asset": "background-phone",
+            "fit": "top",
+            "dim": 0.45
+          }
+        },
+        "typography": {
+          "scale": 1
+        },
+        "player": {
+          "buttonScale": 1,
+          "playButtonScale": 1.2
+        }
+      },
+      "tv": {
+        "typography": {
+          "scale": 1.05,
+          "titleScale": 1.1
+        },
+        "motion": {
+          "focusZoom": 1.1
+        }
+      },
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#E0102A",
+            "#B0001C",
+            "#FF3B4E",
+            "#9B1B5A",
+            "#7C4DFF",
+            "#FFB300",
+            "#00B8D4",
+            "#E6E6E6"
+          ]
+        },
+        "colors.focus": {
+          "swatches": [
+            "#FF3B4E",
+            "#FFFFFF",
+            "#FFB300",
+            "#00B8D4"
+          ]
+        },
+        "colors.surface": {
+          "swatches": [
+            "#140810",
+            "#0E0E12",
+            "#1A0A0A",
+            "#101018"
+          ]
+        },
+        "colors.border": {
+          "swatches": [
+            "#8A1424",
+            "#4A1C26",
+            "#FFFFFF",
+            "#FFB300"
+          ]
+        },
+        "colors.textPrimary": true,
+        "background": true,
+        "shape.cardRadius": {
+          "min": 0,
+          "max": 28
+        },
+        "shape.buttonRadius": {
+          "min": 0,
+          "max": 32
+        },
+        "shape.dialogRadius": {
+          "min": 0,
+          "max": 32
+        },
+        "shape.heroRadius": {
+          "min": 0,
+          "max": 32
+        },
+        "shape.railItemRadius": {
+          "min": 0,
+          "max": 24
+        },
+        "shape.cardBorder": {
+          "min": 0,
+          "max": 3
+        },
+        "shape.dialogBorder": {
+          "min": 0,
+          "max": 3
+        },
+        "typography.scale": {
+          "min": 0.9,
+          "max": 1.3
+        },
+        "typography.titleScale": {
+          "min": 0.9,
+          "max": 1.3
+        },
+        "typography.bodyScale": {
+          "min": 0.9,
+          "max": 1.3
+        },
+        "elevation.cardShadow": {
+          "min": 0,
+          "max": 1
+        },
+        "elevation.heroScrim": {
+          "min": 0.3,
+          "max": 1
+        },
+        "motion.focusZoom": {
+          "min": 1,
+          "max": 1.15
+        },
+        "motion.crossfadeMs": {
+          "min": 0,
+          "max": 800
+        },
+        "motion.heroDrift": true,
+        "player.buttonScale": {
+          "min": 0.8,
+          "max": 1.4
+        },
+        "player.playButtonScale": {
+          "min": 0.8,
+          "max": 1.6
+        },
+        "player.seekBarScale": {
+          "min": 0.8,
+          "max": 2
+        },
+        "player.labelScale": {
+          "min": 0.85,
+          "max": 1.3
+        },
+        "player.buttonShape": true
+      }
+    },
+    {
+      "id": "luna-sangre",
+      "name": {
+        "es": "Kino TV Pro · Luna de Sangre",
+        "en": "Kino TV Pro · Blood Moon"
+      },
+      "experience": "full",
+      "pluginColors": "override",
+      "colors": {
+        "accent": "#FF2D3F",
+        "onAccent": "#FFFFFF",
+        "background": "#0A0204",
+        "surface": "#140810",
+        "surfaceHigh": "#22101A",
+        "railPanel": "#0D0509",
+        "textPrimary": "#F5ECEE",
+        "textSecondary": "#BFA9AE",
+        "focus": "#FF3B4E",
+        "onFocus": "#000000",
+        "outline": "#4A1C26",
+        "border": "#8A1424",
+        "favorite": "#FF3B4E",
+        "placeholderTop": "#1E0A12",
+        "placeholderBottom": "#0A0306",
+        "scrim": "#000000"
+      },
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#0A0204",
+          "#3A0410",
+          "#7A0A1E"
+        ],
+        "angle": 160,
+        "image": {
+          "asset": "background",
+          "fit": "cover",
+          "dim": 0.35
+        }
+      },
+      "shape": {
+        "cardRadius": 14,
+        "channelRadius": 14,
+        "buttonRadius": 24,
+        "chipRadius": 20,
+        "dialogRadius": 22,
+        "inputRadius": 12,
+        "heroRadius": 20,
+        "railItemRadius": 14,
+        "dialogBorder": 1,
+        "menuBorder": 1,
+        "headerBorder": 1,
+        "cardBorder": 0,
+        "panelBorder": 1
+      },
+      "typography": {
+        "scale": 1,
+        "titleScale": 1.08,
+        "bodyScale": 1
+      },
+      "elevation": {
+        "cardShadow": 0.6,
+        "dialogShadow": 0.8,
+        "heroScrim": 0.7
+      },
+      "motion": {
+        "focusZoom": 1.08,
+        "crossfadeMs": 420,
+        "heroDrift": "on"
+      },
+      "player": {
+        "buttonScale": 1.1,
+        "playButtonScale": 1.3,
+        "seekBarScale": 1.3,
+        "labelScale": 1,
+        "buttonShape": "circle"
+      },
+      "style": {
+        "gloss": 0.8
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "surfaces": {
+        "button": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#FF2D3F",
+              "#8E0012"
+            ],
+            "angle": 180
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#FF8A95"
+          },
+          "glow": {
+            "color": "#FF2D3F",
+            "radius": 12,
+            "alpha": 0.5
+          }
+        },
+        "navActive": {
+          "fill": {
+            "type": "solid",
+            "color": "#2A0A12"
+          },
+          "stroke": {
+            "width": 1.5,
+            "color": "#FF2D3F"
+          },
+          "glow": {
+            "color": "#FF2D3F",
+            "radius": 10,
+            "alpha": 0.55
+          }
+        },
+        "card": {
+          "glow": {
+            "color": "#FF2D3F",
+            "radius": 8,
+            "alpha": 0.2
+          }
+        },
+        "cardFocus": {
+          "stroke": {
+            "width": 2,
+            "color": "#F5ECEE"
+          },
+          "glow": {
+            "color": "#FF2D3F",
+            "radius": 16,
+            "alpha": 0.6
+          }
+        },
+        "focus": {
+          "stroke": {
+            "width": 2,
+            "color": "#FF3B4E"
+          },
+          "glow": {
+            "color": "#FF2D3F",
+            "radius": 10,
+            "alpha": 0.5
+          }
+        },
+        "hero": {
+          "stroke": {
+            "width": 1,
+            "color": "#8A1424"
+          },
+          "glow": {
+            "color": "#FF2D3F",
+            "radius": 18,
+            "alpha": 0.35
+          }
+        },
+        "progress": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#FF3B4E",
+              "#FF2D3F"
+            ],
+            "angle": 90
+          }
+        }
+      },
+      "logo": {
+        "wordmark": {
+          "size": [
+            393,
+            48
+          ],
+          "paths": [
+            {
+              "d": "M24 4 A20 20 0 1 0 24 44 A20 20 0 1 0 24 4 Z",
+              "fill": "accent"
+            },
+            {
+              "d": "M10 24 L20 20 L24 14 L27 20 L38 18 L30 24 L34 30 L25 27 L18 32 L20 26 Z",
+              "fill": "#0A0306"
+            },
+            {
+              "d": "M89 40H84L71 23L67 26V40H63V4H67V22Q69 20 70 18Q72 17 74 15L83 4H88L74 20ZM98 13V40H93V13ZM96 3Q96 3 97 4Q98 4 98 6Q98 7 97 8Q96 9 96 9Q94 9 94 8Q93 7 93 6Q93 4 94 4Q94 3 96 3ZM119 13Q124 13 126 15Q129 17 129 23V40H124V23Q124 20 123 18Q121 16 118 16Q114 16 112 19Q110 21 110 26V40H106V13H110L110 17H110Q111 15 113 14Q114 14 116 13Q117 13 119 13ZM160 26Q160 30 159 32Q159 35 157 37Q155 39 153 40Q151 40 148 40Q145 40 143 40Q141 39 139 37Q137 35 136 32Q136 30 136 26Q136 22 137 19Q138 16 141 14Q144 13 148 13Q152 13 154 14Q157 16 159 19Q160 22 160 26ZM140 26Q140 30 141 32Q142 34 143 36Q145 37 148 37Q151 37 152 36Q154 34 155 32Q156 30 156 26Q156 23 155 21Q154 19 152 18Q151 16 148 16Q144 16 142 19Q140 22 140 26ZM192 40H188V8H176V4H203V8H192ZM234 4 221 40H217L204 4H208L217 27Q217 29 218 30Q218 31 218 33Q219 34 219 35Q219 34 219 32Q220 31 220 30Q221 29 221 27L229 4Z",
+              "fill": "textPrimary"
+            },
+            {
+              "d": "M286 4 H383 Q389 4 389 10 V40 Q389 46 383 46 H286 Q280 46 280 40 V10 Q280 4 286 4 Z",
+              "fill": "accent"
+            },
+            {
+              "d": "M308 4Q315 4 318 7Q322 10 322 15Q322 17 321 19Q320 21 319 23Q317 24 314 25Q311 26 307 26H303V40H299V4ZM308 8H303V22H307Q310 22 313 22Q315 21 316 19Q317 18 317 15Q317 12 315 10Q313 8 308 8ZM341 13Q342 13 343 13Q344 13 344 13L344 17Q343 17 342 17Q341 17 341 17Q339 17 338 17Q336 18 335 19Q334 20 334 22Q333 24 333 26V40H328V13H332L333 18H333Q334 17 335 15Q336 14 338 13Q339 13 341 13ZM372 26Q372 30 372 32Q371 35 369 37Q367 39 365 40Q363 40 360 40Q357 40 355 40Q353 39 351 37Q350 35 349 32Q348 30 348 26Q348 22 349 19Q351 16 353 14Q356 13 360 13Q364 13 366 14Q369 16 371 19Q372 22 372 26ZM352 26Q352 30 353 32Q354 34 356 36Q357 37 360 37Q363 37 364 36Q366 34 367 32Q368 30 368 26Q368 23 367 21Q366 19 364 18Q363 16 360 16Q356 16 354 19Q352 22 352 26Z",
+              "fill": "onAccent"
+            }
+          ]
+        },
+        "mark": {
+          "size": [
+            48,
+            48
+          ],
+          "paths": [
+            {
+              "d": "M24 4 A20 20 0 1 0 24 44 A20 20 0 1 0 24 4 Z",
+              "fill": "accent"
+            },
+            {
+              "d": "M10 24 L20 20 L24 14 L27 20 L38 18 L30 24 L34 30 L25 27 L18 32 L20 26 Z",
+              "fill": "#0A0306"
+            }
+          ]
+        }
+      },
+      "assets": [
+        {
+          "id": "background",
+          "path": "assets/background.png",
+          "sha256": "682fe84e266d06f25975ad7be81034f1402c1d78d6e2ebd5e8b425f04c599857",
+          "bytes": 1980727
+        },
+        {
+          "id": "background-phone",
+          "path": "assets/background-phone.png",
+          "sha256": "7cfff94b08ebc4ec5277fc7d8003dcec5a935614e50d61eb377a67f263894691",
+          "bytes": 1883358
+        }
+      ],
+      "phone": {
+        "background": {
+          "type": "gradient",
+          "colors": [
+            "#0A0204",
+            "#3A0410",
+            "#7A0A1E"
+          ],
+          "angle": 180,
+          "image": {
+            "asset": "background-phone",
+            "fit": "top",
+            "dim": 0.35
+          }
+        },
+        "typography": {
+          "scale": 1
+        },
+        "player": {
+          "buttonScale": 1,
+          "playButtonScale": 1.2
+        }
+      },
+      "tv": {
+        "typography": {
+          "scale": 1.05,
+          "titleScale": 1.1
+        },
+        "motion": {
+          "focusZoom": 1.1
+        }
+      },
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#E0102A",
+            "#B0001C",
+            "#FF3B4E",
+            "#9B1B5A",
+            "#7C4DFF",
+            "#FFB300",
+            "#00B8D4",
+            "#E6E6E6"
+          ]
+        },
+        "colors.focus": {
+          "swatches": [
+            "#FF3B4E",
+            "#FFFFFF",
+            "#FFB300",
+            "#00B8D4"
+          ]
+        },
+        "background": true,
+        "shape.cardRadius": {
+          "min": 0,
+          "max": 28
+        },
+        "shape.buttonRadius": {
+          "min": 0,
+          "max": 32
+        },
+        "typography.scale": {
+          "min": 0.9,
+          "max": 1.3
+        },
+        "motion.focusZoom": {
+          "min": 1,
+          "max": 1.15
+        },
+        "player.buttonScale": {
+          "min": 0.8,
+          "max": 1.4
+        },
+        "player.playButtonScale": {
+          "min": 0.8,
+          "max": 1.6
+        },
+        "player.buttonShape": true
+      }
+    },
+    {
+      "id": "cuervo-lite",
+      "name": {
+        "es": "Kino TV Pro · Ligero",
+        "en": "Kino TV Pro · Lite"
+      },
+      "experience": "light",
+      "colors": {
+        "accent": "#E0102A",
+        "onAccent": "#FFFFFF",
+        "background": "#07030A",
+        "surface": "#140810",
+        "surfaceHigh": "#22101A",
+        "railPanel": "#0D0509",
+        "textPrimary": "#F5ECEE",
+        "textSecondary": "#BFA9AE",
+        "focus": "#FF3B4E",
+        "onFocus": "#000000",
+        "outline": "#4A1C26",
+        "border": "#8A1424",
+        "favorite": "#FF3B4E",
+        "placeholderTop": "#1E0A12",
+        "placeholderBottom": "#0A0306",
+        "scrim": "#000000"
+      },
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#07030A",
+          "#2A0610",
+          "#5A0A18"
+        ],
+        "angle": 160
+      },
+      "logo": {
+        "mark": {
+          "size": [
+            48,
+            48
+          ],
+          "paths": [
+            {
+              "d": "M24 4 A20 20 0 1 0 24 44 A20 20 0 1 0 24 4 Z",
+              "fill": "accent"
+            },
+            {
+              "d": "M10 24 L20 20 L24 14 L27 20 L38 18 L30 24 L34 30 L25 27 L18 32 L20 26 Z",
+              "fill": "#0A0306"
+            }
+          ]
+        }
+      },
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#E0102A",
+            "#B0001C",
+            "#FF3B4E",
+            "#9B1B5A",
+            "#7C4DFF",
+            "#FFB300",
+            "#00B8D4",
+            "#E6E6E6"
+          ]
+        },
+        "typography.scale": {
+          "min": 0.9,
+          "max": 1.3
+        }
+      }
+    }
+  ]
+}
